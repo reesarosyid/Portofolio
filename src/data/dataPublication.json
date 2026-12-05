@@ -44,5 +44,57 @@
     "finding": " Experimental results showed that MobileNetV2 achieved a test accuracy of 95%, higher than the simple CNN of only 82%.",
     "lang": "id",
     "abstract": "Korosi merupakan permasalahan utama yang menyebabkan kerugian ekonomi yang signifikan di berbagai industri, termasuk transportasi, energi, dan manufaktur. Deteksi dini korosi sangat penting untuk mengurangi dampak negatifnya. Penelitian ini bertujuan mengembangkan sistem klasifikasi korosi otomatis berbasis Convolutional Neural Networks (CNN) dengan pendekatan transfer learning. Dua model dievaluasi, yaitu arsitektur CNN sederhana dan MobileNetV2 yang telah dilatih sebelumnya. Dataset terdiri dari gambar korosi dan non-korosi yang dibagi menjadi data pelatihan, validasi, dan pengujian. Teknik augmentasi data diterapkan untuk meningkatkan variasi dan jumlah sampel dalam proses pelatihan. Hasil eksperimen menunjukkan bahwa MobileNetV2 mencapai akurasi pengujian sebesar 95%, lebih tinggi dibandingkan CNN sederhana yang hanya mencapai 82%. Selain itu, MobileNetV2 menunjukkan performa yang lebih baik dalam mengidentifikasi kedua kelas (korosi dan non-korosi). Meskipun terdapat indikasi overfitting akibat keterbatasan dataset, pendekatan transfer learning secara signifikan meningkatkan performa klasifikasi. Sistem ini berpotensi untuk diterapkan dalam aplikasi industri secara real-time guna mengurangi kerugian ekonomi akibat korosi. Penelitian lanjutan disarankan untuk meningkatkan generalisasi model dengan menggunakan dataset yang lebih besar serta menerapkan teknik regularisasi yang lebih kuat."
+  },
+  {
+    "title": "Strategi Meaningful Learning Berbasis Google Teachable Machine untuk Penguatan Kompetensi Guru di SMK Negeri 9 Semarang",
+    "authors": [
+      "Prabowo, W. A. E.",
+      "Kurniawan, A. W.",
+      "Budi, S.",
+      "Sudibyo, U.",
+      "Rustad, S.",
+      "Rosyid, M. R.",
+      "Mawaddah, L.",
+      "Imani, I."
+    ],
+    "date": "Sep 18, 2026",
+    "journal": "DEDIKASI: Jurnal Pengabdian Masyarakat",
+    "doi": "http://e-journal.metrouniv.ac.id/index.php/jpm",
+    "finding": "The results show that the program was carried out according to design and resulted in GTM practical experience, development of a meaningful learning-based lesson plan. The average knowledge score increased from 4.30 to 4.73 and showed a statistically significant difference (p=0.009). Meanwhile, the perception/readiness score increased from 3.85 to 4.25, but did not show a significant difference (p=0.091).",
+    "lang": "id",
+    "abstract": "Perkembangan kecerdasan artifisial (AI) dalam pendidikan menuntut guru memiliki kesiapan pedagogis dalam memanfaatkan teknologi secara bermakna. Program kemitraan masyarakat ini bertujuan memperkuat literasi AI guru melalui pelatihan Google Teachable Machine (GTM) berbasis meaningful learning di SMKN 9 Semarang. Kegiatan dilaksanakan melalui enam tahap, meliputi sosialisasi dan identifikasi kebutuhan, pelatihan konsep, praktik GTM, penyusunan lesson plan, pendampingan dan evaluasi, serta keberlanjutan program. Peserta kegiatan berjumlah 40 guru. Data dikumpulkan melalui pre-test, post-test, observasi, refleksi peserta, dan dokumentasi, kemudian dianalisis secara deskriptif kuantitatif, inferensial menggunakan uji Wilcoxon signed-rank, dan deskriptif kualitatif. Analisis komparatif pengetahuan dibatasi pada butir yang memiliki substansi sebanding antara pre-test dan post-test (Q1, Q6-Q9). Hasil menunjukkan bahwa program terlaksana sesuai rancangan serta menghasilkan pengalaman praktik GTM, pengembangan lesson plan berbasis meaningful learning. Rata-rata skor pengetahuan meningkat dari 4,30 menjadi 4,73 dan menunjukkan perbedaan yang signifikan secara statistik (p=0,009). Sementara itu, skor persepsi/kesiapan meningkat dari 3,85 menjadi 4,25, tetapi belum menunjukkan perbedaan yang signifikan (p=0,091). Temuan ini menunjukkan bahwa dampak awal pelatihan terutama terlihat pada penguatan pengetahuan AI guru, sedangkan kesiapan implementatif masih memerlukan pendampingan lebih lanjut."
+  },
+  {
+    "title": "Unsupervised Masking of Sedimentary Pores using K-Means and Fuzzy C-Means Clustering",
+    "authors": [
+      "Mawaddah, L.",
+      "Gumelar, R. S.",
+      "Rosyid, M. R.",
+      "Akrom, M.",
+      "Rustad, S.",
+      "Sutojo, T."
+    ],
+    "date": "Sep 18, 2025",
+    "journal": "2025 International Seminar on Application for Technology of Information and Communication (iSemantic)",
+    "doi": "https://doi.org/10.1109/ISemantic67418.2025.11291689",
+    "finding": " For K-Means, the optimal result was obtained at K = 4, with evaluation metrics showing SSE = 55,527,170.03, DBI = 0.53, and CHI = 2,731,977.85. For FCM, the best performance was achieved at K = 3, with PC = 0.78, PE = 0.39, and XBI = 0.13 averaged across the dataset.",
+    "lang": "en",
+    "abstract": "This study presents an effective methodology for identifying pore structures in rock images through image enhancement and clustering-based segmentation. The preprocessing stage utilized Contrast Limited Adaptive Histogram Equalization (CLAHE), which significantly improved image contrast and enhanced feature visibility. Segmentation was then performed using both K-Means and Fuzzy C-Means (FCM) clustering algorithms, evaluated across multiple cluster configurations. For K-Means, the optimal result was obtained at K = 4, with evaluation metrics showing SSE = 55,527,170.03, DBI = 0.53, and CHI = 2,731,977.85. For FCM, the best performance was achieved at K = 3, with PC = 0.78, PE = 0.39, and XBI = 0.13 averaged across the dataset. Binary pore masks were generated by converting clustered images to the HSL color space and selecting the darkest cluster as the pore region. When compared to the ground truth (10% pore), the proposed K-Means-Based method yielded a highly accurate pore proportion of 10.16%, outperforming the standard K-Means (10.73%) and FCM (14.65%) approaches. These results demonstrate the robustness of the proposed segmentation pipeline in accurately isolating pore regions, making it a reliable approach for digital rock analysis and related geological applications."
+  },
+  {
+    "title": "An Improved EfficientNetB4-Based Deep Learning Model for Reliable Skin Cancer Classification from Dermoscopic Images",
+    "authors": [
+      "Rosyid, M. R.",
+      "Mawaddah, L.",
+      "Shidik, G. F.",
+      "Akrom, M.",
+      "Rustad, S."
+    ],
+    "date": "Sep 2, 2026",
+    "journal": "2026 13th International Conference on Electrical Engineering, Computer Science and Informatics (EECSI)",
+    "doi": "https://doi.org/10.1109/EECSI71504.2026.11801387",
+    "finding": "Experimental results show that the proposed method achieves an overall accuracy of 90%, with strong macro-averaged performance and high AUC values across all classes, outperforming several existing state-of-the-art methods on the same dataset.",
+    "lang": "en",
+    "abstract": "Skin cancer is among the most common and potentially fatal diseases worldwide, making early and accurate diagnosis critical to reducing mortality rates. Deep learning-based dermoscopic image analysis has demonstrated considerable promise for improving diagnostic accuracy. However, issues such as class imbalance, high visual variability, and poor representation of minority classes continue to limit model performance. This study proposes an efficient deep learning-based framework for multi-class skin cancer classification using dermoscopic images from the HAM10000 dataset. The proposed approach is built on a pre-trained EfficientNetB4 backbone and incorporates class-balanced oversampling, high-resolution input images, advanced data augmentation, full fine-tuning of the backbone network, and test-time augmentation to improve classification robustness and stability. Model performance is evaluated using a stratified data split and assessed with metrics including accuracy, precision, recall, F1-score, normalized confusion matrices, and ROC-AUC analysis. Experimental results show that the proposed method achieves an overall accuracy of 90%, with strong macro-averaged performance and high AUC values across all classes, outperforming several existing state-of-the-art methods on the same dataset. Despite these improvements, melanoma remains the most challenging class due to its visual similarity to benign lesions, indicating the need for further refinement. Overall, the proposed framework shows strong potential as a reliable decision-support tool for automated skin cancer screening and early diagnosis."
   }
 ]
