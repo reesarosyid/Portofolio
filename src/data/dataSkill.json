@@ -1,261 +1,176 @@
-[{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa64"
+[
+  {
+    "skill": "Problem Solving",
+    "group": "Soft Skills",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Problem Solving",
-  "group": "Soft Skills",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa65"
+  {
+    "skill": "Communication and Team Collaboration",
+    "group": "Soft Skills",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Communication and Team Collaboration",
-  "group": "Soft Skills",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa66"
+  {
+    "skill": "Critical Thinking",
+    "group": "Soft Skills",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Critical Thinking",
-  "group": "Soft Skills",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa67"
+  {
+    "skill": "Time Management",
+    "group": "Soft Skills",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Time Management",
-  "group": "Soft Skills",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa68"
+  {
+    "skill": "Data Analysis",
+    "group": "Machine Learning & Research",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Data Analysis",
-  "group": "Machine Learning & Research",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa69"
+  {
+    "skill": "Machine Learning",
+    "group": "Machine Learning & Research",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Machine Learning",
-  "group": "Machine Learning & Research",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa6a"
+  {
+    "skill": "Database",
+    "group": "Data Engineering & Tools",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Database",
-  "group": "Data Engineering & Tools",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa6b"
+  {
+    "skill": "Research Project",
+    "group": "Machine Learning & Research",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Research Project",
-  "group": "Machine Learning & Research",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa6c"
+  {
+    "skill": "Basic Quantum Computing",
+    "group": "Machine Learning & Research",
+    "bar": 2,
+    "level": "Beginner"
   },
-  "skill": "Basic Quantum Computing",
-  "group": "Machine Learning & Research",
-  "bar": 2,
-  "level": "Beginner"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa6d"
+  {
+    "skill": "Project Management",
+    "group": "Soft Skills",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Project Management",
-  "group": "Soft Skills",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa6e"
+  {
+    "skill": "Python",
+    "group": "Programming",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Python",
-  "group": "Programming",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa6f"
+  {
+    "skill": "SQL",
+    "group": "Programming",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "SQL",
-  "group": "Programming",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa70"
+  {
+    "skill": "NoSQL",
+    "group": "Programming",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "NoSQL",
-  "group": "Programming",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa71"
+  {
+    "skill": "Linux Script",
+    "group": "Programming",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Linux Script",
-  "group": "Programming",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa72"
+  {
+    "skill": "HTML",
+    "group": "Programming",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "HTML",
-  "group": "Programming",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa73"
+  {
+    "skill": "CSS",
+    "group": "Programming",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "CSS",
-  "group": "Programming",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa74"
+  {
+    "skill": "JavaScript",
+    "group": "Programming",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "JavaScript",
-  "group": "Programming",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa75"
+  {
+    "skill": "Tensorflow",
+    "group": "Machine Learning & Research",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Tensorflow",
-  "group": "Machine Learning & Research",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa76"
+  {
+    "skill": "Qiskit",
+    "group": "Machine Learning & Research",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Qiskit",
-  "group": "Machine Learning & Research",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa77"
+  {
+    "skill": "Scikit-learn",
+    "group": "Machine Learning & Research",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Scikit-learn",
-  "group": "Machine Learning & Research",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa78"
+  {
+    "skill": "Streamlit",
+    "group": "Data Engineering & Tools",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Streamlit",
-  "group": "Data Engineering & Tools",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa79"
+  {
+    "skill": "Visual Studio Code",
+    "group": "Data Engineering & Tools",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Visual Studio Code",
-  "group": "Data Engineering & Tools",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa7a"
+  {
+    "skill": "Docker",
+    "group": "Data Engineering & Tools",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Docker",
-  "group": "Data Engineering & Tools",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa7b"
+  {
+    "skill": "Microsoft Office",
+    "group": "Data Engineering & Tools",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Microsoft Office",
-  "group": "Data Engineering & Tools",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa7c"
+  {
+    "skill": "Github",
+    "group": "Data Engineering & Tools",
+    "bar": 4,
+    "level": "Advanced"
   },
-  "skill": "Github",
-  "group": "Data Engineering & Tools",
-  "bar": 4,
-  "level": "Advanced"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa7d"
+  {
+    "skill": "PowerBI",
+    "group": "Data Engineering & Tools",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "PowerBI",
-  "group": "Data Engineering & Tools",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa7e"
+  {
+    "skill": "Superset",
+    "group": "Data Engineering & Tools",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Superset",
-  "group": "Data Engineering & Tools",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa7f"
+  {
+    "skill": "Airflow",
+    "group": "Data Engineering & Tools",
+    "bar": 3,
+    "level": "Intermediate"
   },
-  "skill": "Airflow",
-  "group": "Data Engineering & Tools",
-  "bar": 3,
-  "level": "Intermediate"
-},
-{
-  "_id": {
-    "$oid": "6796653eb1044ceea3f8aa80"
-  },
-  "skill": "Kafka",
-  "group": "Data Engineering & Tools",
-  "bar": 2,
-  "level": "Beginner"
-}]
+  {
+    "skill": "Kafka",
+    "group": "Data Engineering & Tools",
+    "bar": 2,
+    "level": "Beginner"
+  }
+]

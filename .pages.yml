@@ -1,0 +1,262 @@
+# Configuration for https://app.pagescms.org
+# Every key in a data file must be declared here, otherwise saving removes it.
+media:
+  - name: images
+    label: Images
+    input: public/Img
+    output: /Img
+    categories: [image]
+    rename: safe
+  - name: documents
+    label: Documents
+    input: public/data
+    output: /data
+    categories: [document]
+    rename: safe
+
+settings:
+  commit:
+    identity: user
+
+content:
+  - name: profile
+    label: Profile
+    type: file
+    path: src/data/dataProfile.json
+    fields:
+      - name: name
+        type: string
+        required: true
+      - name: short_name
+        type: string
+        label: Short name (navbar)
+      - name: photo
+        type: image
+        options: { media: images, path: public/Img/Profile }
+      - name: location
+        type: string
+      - name: headline
+        type: string
+        required: true
+      - name: tagline
+        type: string
+      - name: intro
+        type: text
+        required: true
+      - name: gpa
+        type: string
+        label: GPA
+      - name: gpa_label
+        type: string
+        label: GPA label
+      - name: award
+        type: string
+        label: Award highlight
+      - name: award_label
+        type: string
+        label: Award label
+      - name: contact
+        type: text
+        label: Contact text
+      - name: email
+        type: string
+        required: true
+      - name: github
+        type: string
+        label: GitHub URL
+      - name: linkedin
+        type: string
+        label: LinkedIn URL
+      - name: instagram
+        type: string
+        label: Instagram URL
+      - name: resume
+        label: Resume (PDF)
+        type: file
+        options: { media: documents, extensions: [pdf] }
+
+  - name: experience
+    label: Experience
+    type: file
+    path: src/data/dataExperience.json
+    list: true
+    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
+    fields:
+      - name: img_path
+        label: Logo
+        type: image
+        options: { media: images, path: public/Img/Experience }
+      - name: title
+        type: string
+        required: true
+      - name: company
+        type: string
+        required: true
+      - name: period
+        type: object
+        fields:
+          - name: start
+            type: string
+            required: true
+            description: "Format: Sep 2023"
+            pattern:
+              regex: '^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{4}$'
+              message: Format harus seperti Sep 2023
+          - name: end
+            type: string
+            required: true
+            description: "Format: Mar 2025, atau Present"
+            pattern:
+              regex: '^((Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{4}|Present)$'
+              message: Format harus seperti Mar 2025 atau Present
+      - name: location
+        type: string
+      - name: type
+        type: string
+      - name: achievements
+        type: string
+        description: "Hanya 3 poin pertama yang tampil di web."
+        list: true
+
+  - name: projects
+    label: Projects
+    type: file
+    path: src/data/dataProject.json
+    list: true
+    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: problem
+        type: text
+        required: true
+      - name: approach
+        type: text
+        required: true
+      - name: result
+        type: text
+      - name: stack
+        type: string
+        list: true
+      - name: link
+        type: object
+        fields:
+          - { name: label, type: string }
+          - { name: href, label: URL, type: string }
+
+  - name: publications
+    label: Publications
+    type: file
+    path: src/data/dataPublication.json
+    list: true
+    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
+    fields:
+      - name: img_path
+        label: Contributor photos
+        type: image
+        options: { media: images, path: public/Img/Publication, multiple: true }
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: string
+        description: "Format: Jul 16, 2024"
+      - name: journal
+        type: string
+        required: true
+      - name: doi
+        type: string
+        label: DOI URL
+      - name: finding
+        type: text
+        label: Key finding (satu kalimat)
+      - name: lang
+        type: select
+        label: Language of title and abstract
+        options: { values: [en, id] }
+      - name: abstract
+        type: text
+
+  - name: skills
+    label: Skills
+    type: file
+    path: src/data/dataSkill.json
+    list: true
+    fields:
+      - name: skill
+        type: string
+        required: true
+      - name: group
+        type: select
+        required: true
+        options:
+          values:
+            - "Machine Learning & Research"
+            - "Programming"
+            - "Data Engineering & Tools"
+            - "Soft Skills"
+      - name: bar
+        type: number
+        hidden: true
+      - name: level
+        type: string
+        hidden: true
+
+  - name: education
+    label: Education
+    type: file
+    path: src/data/dataEducation.json
+    list: true
+    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
+    fields:
+      - name: img_path
+        label: Logo
+        type: image
+        options: { media: images, path: public/Img/Education }
+      - name: school
+        type: string
+        required: true
+      - name: start_date
+        type: string
+        label: Start year
+      - name: end_date
+        type: string
+        label: End year
+      - name: field
+        type: string
+      - name: grade
+        type: string
+      - name: thesis
+        type: text
+      - name: show_on_site
+        type: boolean
+        label: Show on site
+        default: true
+
+  - name: certificates
+    label: Certificates
+    type: file
+    path: src/data/dataCertificate.json
+    list: true
+    description: "3 entri teratas tampil di halaman. Geser yang terbaru ke paling atas."
+    fields:
+      - name: img_path
+        label: Logo
+        type: image
+        options: { media: images, path: public/Img/CertificateNSkill }
+      - name: company
+        type: string
+        required: true
+      - name: title
+        type: string
+        required: true
+      - name: issued
+        type: string
+        description: "Format: Dec 2024"
+      - name: credentialId
+        type: string
+        label: Credential ID
+      - name: link
+        type: string
+        label: Credential URL

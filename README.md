@@ -10,6 +10,12 @@ npm start       # serve the build
 ```
 
 - `src/app` - layout and page
-- `src/components` - header, footer and shared pieces
-- `src/data` - page content (JSON)
+- `src/components` - page pieces
+- `src/data` - all page content (JSON)
 - `public` - images and resume
+
+## Editing content
+
+Content is edited at https://app.pagescms.org (configured by `.pages.yml`). Each save is a commit to this repository, and Vercel rebuilds the site. Run `git pull` before editing locally.
+
+After changing `.pages.yml` or the data shape: `python3 scripts/check-cms.py` (needs PyYAML).

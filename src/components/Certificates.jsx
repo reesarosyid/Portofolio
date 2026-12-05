@@ -6,12 +6,12 @@ import certificates from "../data/dataCertificate.json";
 function List({ items }) {
   return (
     <ul className="space-y-4">
-      {items.map((item) => (
-        <li key={item._id.$oid} className="flex items-start gap-3">
-          <img src={`/${item.img_path}`} alt="" className="h-10 w-10 shrink-0 rounded-lg bg-white object-contain p-1 grayscale" />
+      {items.map((item, index) => (
+        <li key={index} className="flex items-start gap-3">
+          {item.img_path && <img src={item.img_path} alt="" className="h-10 w-10 shrink-0 rounded-lg bg-white object-contain p-1 grayscale" />}
           <div className="min-w-0">
-            <a href={item.link} target="_blank" rel="noreferrer" className="text-sm font-medium underline-offset-4 hover:underline">{item.title}</a>
-            <p className="font-mono text-xs text-muted">{item.company} · {item.issued} · ID {item.credentialId}</p>
+            <a href={item.link || undefined} target="_blank" rel="noreferrer" className="text-sm font-medium underline-offset-4 hover:underline">{item.title}</a>
+            <p className="font-mono text-xs text-muted">{[item.company, item.issued, item.credentialId && `ID ${item.credentialId}`].filter(Boolean).join(" · ")}</p>
           </div>
         </li>
       ))}

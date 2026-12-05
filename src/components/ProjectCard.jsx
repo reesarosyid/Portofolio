@@ -20,17 +20,17 @@ export default function ProjectCard({ project, number }) {
           </div>
         ))}
       </dl>
-      {project.stack && (
+      {project.stack?.length > 0 && (
         <ul aria-label="Stack" className="mt-5 flex flex-wrap gap-2">
-          {project.stack.map((tech) => (
-            <li key={tech} className="tag">{tech}</li>
+          {project.stack.map((tech, index) => (
+            <li key={index} className="tag">{tech}</li>
           ))}
         </ul>
       )}
-      {project.link && (
+      {project.link?.href && (
         <p className="mt-auto pt-5 text-sm">
           <a href={project.link.href} target="_blank" rel="noreferrer" className="link">
-            {project.link.label} <span aria-hidden="true" className="arrow">→</span>
+            {project.link.label || "Open"} <span aria-hidden="true" className="arrow">→</span>
           </a>
         </p>
       )}

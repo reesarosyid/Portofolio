@@ -1,8 +1,10 @@
+import profile from "../data/dataProfile.json";
+
 const socials = [
-  ["https://github.com/reesarosyid", "github", "GitHub"],
-  ["https://www.linkedin.com/in/mreesarosyid/", "linkedin", "LinkedIn"],
-  ["https://www.instagram.com/reesarosyid/", "instagram", "Instagram"],
-];
+  [profile.github, "github", "GitHub"],
+  [profile.linkedin, "linkedin", "LinkedIn"],
+  [profile.instagram, "instagram", "Instagram"],
+].filter(([href]) => href);
 
 export default function Socials() {
   return (

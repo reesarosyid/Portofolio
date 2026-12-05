@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import profile from "../data/dataProfile.json";
 
 const links = ["About", "Projects", "Publications", "Experience", "Skills", "Contact"];
 
@@ -39,7 +40,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg/80 backdrop-blur">
       <nav aria-label="Main" className="mx-auto flex max-w-5xl items-center justify-between px-5 py-3">
-        <a href="#about" className="font-semibold">M. Reesa Rosyid</a>
+        <a href="#about" className="font-semibold">{profile.short_name || profile.name}</a>
         <ul className="hidden gap-6 md:flex">{items}</ul>
         <button type="button" aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(!open)} className="rounded p-2 md:hidden">
           <span className="sr-only">Menu</span>
