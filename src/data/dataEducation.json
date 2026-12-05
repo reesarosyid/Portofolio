@@ -10,16 +10,6 @@
     "show_on_site": true
   },
   {
-    "img_path": "/Img/Education/unissula.png",
-    "school": "Universitas Islam Sultan Agung",
-    "start_date": "2019",
-    "end_date": "2019",
-    "field": "Bachelor of Industrial Engineering",
-    "grade": "Drop Out",
-    "thesis": "-",
-    "show_on_site": false
-  },
-  {
     "img_path": "/Img/Education/alazhar.png",
     "school": "Al Azhar 15 Islamic High School",
     "start_date": "2016",
