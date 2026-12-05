@@ -9,10 +9,10 @@ const follow = (event) => {
 
 export default function ProjectCard({ project, number }) {
   return (
-    <article onPointerMove={follow} className="reveal card spotlight flex flex-col">
+    <article onPointerMove={follow} className="reveal card spotlight starfield orbit flex flex-col">
       <p className="label flex justify-between gap-3">
-        <span aria-hidden="true">{String(number).padStart(2, "0")}</span>
-        <span>{project.year}</span>
+        <span aria-hidden="true">Mission {String(number).padStart(2, "0")}</span>
+        <span className="rounded-full bg-bg/80 px-2">{project.year}</span>
       </p>
       <h3 className="mt-3 text-xl font-semibold tracking-tight text-accent">{project.title}</h3>
       <dl className="mt-5 space-y-4 text-sm">

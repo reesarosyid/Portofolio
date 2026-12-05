@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "node scripts/build-resume.mjs && next build",
     "start": "next start",
-    "test": "node scripts/test-order.mjs && node scripts/test-blackhole.mjs && node scripts/test-resume.mjs"
+    "test": "node scripts/test-order.mjs && node scripts/test-blackhole.mjs && node scripts/test-resume.mjs && node scripts/test-comet.mjs"
   },
   "engines": {
     "node": ">=20.9.0"
