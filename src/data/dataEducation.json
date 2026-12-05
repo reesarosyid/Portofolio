@@ -18,5 +18,13 @@
     "grade": "90/100",
     "thesis": "-",
     "show_on_site": true
+  },
+  {
+    "img_path": "/Img/Education/udinus.png",
+    "school": "Universitas Dian Nuswantoro",
+    "start_date": "2025",
+    "end_date": "2026",
+    "field": "Master of Computer Science",
+    "show_on_site": true
   }
 ]
