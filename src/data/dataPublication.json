@@ -1,7 +1,14 @@
 [
   {
     "title": "Implementation of quantum machine learning in predicting corrosion inhibition efficiency of expired drugs.",
-    "authors": ["Rosyid, M. R.", "Mawaddah, L.", "Santosa, A. P.", "Akrom, M.", "Rustad, S.", "Dipojono, H. K."],
+    "authors": [
+      "Rosyid, M. R.",
+      "Mawaddah, L.",
+      "Santosa, A. P.",
+      "Akrom, M.",
+      "Rustad, S.",
+      "Dipojono, H. K."
+    ],
     "date": "Jul 16, 2024",
     "journal": "Materials Today Communications, Elsevier",
     "doi": "https://doi.org/10.1016/j.mtcomm.2024.109830",
@@ -10,7 +17,11 @@
   },
   {
     "title": "Investigasi Model Machine Learning Regresi Pada Senyawa Obat Sebagai Inhibitor Korosi.",
-    "authors": ["Rosyid, M. R.", "Mawaddah, L.", "Akrom, M."],
+    "authors": [
+      "Rosyid, M. R.",
+      "Mawaddah, L.",
+      "Akrom, M."
+    ],
     "date": "Jul 29, 2024",
     "journal": "Jurnal Algoritma, Institut Teknologi Garut",
     "doi": "https://doi.org/10.33364/algoritma/v.21-1.1598",
@@ -20,6 +31,13 @@
   },
   {
     "title": "Klasifikasi otomatis korosi menggunakan Convolutional Neural Network dan transfer learning dengan model MobileNetV2",
+    "authors": [
+      "Pratama, H. R.",
+      "Akrom, M.",
+      "Santosa, A. P.",
+      "Rosyid, M. R.",
+      "Mawaddah, L."
+    ],
     "date": "May 23, 2025",
     "journal": "Jurnal Algoritma",
     "doi": "https://doi.org/10.33364/algoritma/v.22-1.2182",
