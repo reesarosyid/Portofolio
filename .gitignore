@@ -9,3 +9,9 @@ data.py
 
 # Ignore docker.sh
 docker.sh
+
+# Next.js
+.next/
+.vercel
+.env*.local
+.DS_Store
