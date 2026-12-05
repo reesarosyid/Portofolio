@@ -1,46 +1,55 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-const links = [
-  ["#Profile", "Profile"],
-  ["#Project", "Project"],
-  ["#Experience", "Experience"],
-  ["#Education", "Education"],
-  ["#Publication", "Publication"],
-  ["#Skill&sertification", "Skill & Certification"],
-];
+const links = ["About", "Projects", "Publications", "Experience", "Skills", "Contact"];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("about");
+
+  useEffect(() => {
+    const ids = links.map((label) => label.toLowerCase());
+    // the current section is the last one whose top has passed the upper third of the screen
+    const update = () => {
+      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      const passed = ids.filter((id) => document.getElementById(id).getBoundingClientRect().top <= window.innerHeight / 3);
+      setActive(atEnd ? ids[ids.length - 1] : passed[passed.length - 1] || ids[0]);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  const items = links.map((label) => {
+    const current = active === label.toLowerCase();
+    return (
+      <li key={label}>
+        <a href={`#${label.toLowerCase()}`} aria-current={current ? "location" : undefined} onClick={() => setOpen(false)} className={`block border-b py-2 text-sm motion-safe:transition-colors hover:text-accent md:py-1 ${current ? "border-accent text-accent" : "border-transparent text-muted"}`}>
+          {label}
+        </a>
+      </li>
+    );
+  });
 
   return (
-    <header className="bg-white shadow-md sticky top-0 z-50">
-      <div className="container mx-auto px-6 py-4 flex justify-between items-center">
-        <div className="text-2xl font-bold text-black">Portofolio</div>
-
-        <nav className="hidden md:block">
-          <ul className="flex space-x-8">
-            {links.map(([href, label]) => (
-              <li key={href}>
-                <a href={href} className="text-gray-700 font-bold hover:text-yellow-400 hover:border-b-2 hover:border-yellow-400 transition-all duration-300">{label}</a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <button type="button" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)} className="md:hidden focus:outline-none">
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16m-7 6h7" />
+    <header className="sticky top-0 z-40 border-b border-line bg-bg/80 backdrop-blur">
+      <nav aria-label="Main" className="mx-auto flex max-w-5xl items-center justify-between px-5 py-3">
+        <a href="#about" className="font-semibold">M. Reesa Rosyid</a>
+        <ul className="hidden gap-6 md:flex">{items}</ul>
+        <button type="button" aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(!open)} className="rounded p-2 md:hidden">
+          <span className="sr-only">Menu</span>
+          <svg aria-hidden="true" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
-      </div>
-
-      <div className={`${open ? "" : "hidden"} md:hidden bg-white px-6`}>
-        {links.map(([href, label]) => (
-          <a key={href} href={href} className="block py-2 text-gray-700 font-bold hover:bg-blue-100 transition-all duration-300">{label}</a>
-        ))}
-      </div>
+      </nav>
+      <div aria-hidden="true" className="progress absolute inset-x-0 -bottom-px h-px bg-accent" />
+      <ul id="mobile-menu" className={`${open ? "" : "hidden"} border-t border-line bg-bg px-5 py-2 md:hidden`}>{items}</ul>
     </header>
   );
 }

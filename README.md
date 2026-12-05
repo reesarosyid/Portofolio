@@ -10,6 +10,6 @@ npm start       # serve the build
 ```
 
 - `src/app` - layout and page
-- `src/components` - header, footer, publication card, skills & certificates
+- `src/components` - header, footer and shared pieces
 - `src/data` - page content (JSON)
 - `public` - images and resume

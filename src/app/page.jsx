@@ -1,154 +1,165 @@
+import Certificates from "../components/Certificates";
+import Circuit from "../components/Circuit";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
-import PublicationCard from "../components/PublicationCard";
-import SkillsCertificates from "../components/SkillsCertificates";
+import ProjectCard from "../components/ProjectCard";
+import Section from "../components/Section";
+import Socials from "../components/Socials";
+import certificates from "../data/dataCertificate.json";
 import education from "../data/dataEducation.json";
 import experience from "../data/dataExperience.json";
+import projects from "../data/dataProject.json";
 import publications from "../data/dataPublication.json";
+import skills from "../data/dataSkill.json";
+
+const proof = [
+  [publications.length, "publications"],
+  ["3.77/4.00", "GPA, Cum Laude"],
+  [certificates.length, "specializations"],
+  ["Top 68", "of 787 Bangkit capstones"],
+];
+
+const skillGroups = ["Machine Learning & Research", "Programming", "Data Engineering & Tools", "Soft Skills"];
+
+// "2023-Sep" -> "Sep 2023"; "Present" stays as is
+const month = (value) => value.split("-").reverse().join(" ");
 
 export default function Home() {
   return (
     <>
       <Header />
-
-      <section id="Profile" className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-700 px-6 py-32 sm:py-40 lg:px-24 bg-white">
-        <div className="flex flex-col lg:flex-row items-center lg:items-start lg:justify-between">
-          <div className="order-1 lg:order-2 mt-10 lg:mt-0 lg:mr-8 flex justify-center lg:justify-start">
-            <img src="/Img/Profile/Profile.png" alt="Muhammad Reesa Rosyid" className="rounded-full shadow-2xl border-4 border-white w-36 h-36 sm:w-48 sm:h-48 lg:w-64 lg:h-64" />
-          </div>
-          <div className="order-2 lg:order-1">
-            <h1 className="text-5xl font-extrabold text-cyan-400 sm:text-6xl drop-shadow-lg">
-              Hi, I&apos;m <span className="text-yellow-400">Muhammad Reesa Rosyid</span>
-            </h1>
-            <h2 className="text-2xl font-semibold text-gray-300">Machine Learning and Data Enthusiast</h2>
-            <p className="mt-6 text-lg text-gray-300 max-w-3xl">
-              Aspiring computer science professional with a robust foundation in machine
-              learning, quantum computing, and data-driven research, complemented by
-              hands-on experience in developing innovative solutions for real-world
-              problems. Passionate about harnessing cutting-edge technologies to
-              address complex challenges, from AI-driven healthcare innovations to
-              sustainable environmental management systems. Eager to contribute to
-              collaborative, forward-thinking projects that push the boundaries of
-              technological advancements and create meaningful impacts in both
-              academic and industrial domains.
-            </p>
-          </div>
-        </div>
-        <div className="mt-8 flex space-x-6">
-          {[
-            ["https://www.instagram.com/reesarosyid/", "instagram", "Instagram"],
-            ["https://www.linkedin.com/in/mreesarosyid/", "linkedin", "LinkedIn"],
-            ["https://github.com/reesarosyid", "github", "GitHub"],
-          ].map(([href, icon, name]) => (
-            <a key={icon} href={href} target="_blank" className="transition-all hover:scale-110 hover:bg-yellow-400 rounded-full p-3 bg-gray-400">
-              <img src={`/Img/Icon/${icon}.svg`} alt={name} className="w-8 h-8" />
-            </a>
-          ))}
-        </div>
-
-        <div className="mt-8 flex space-x-6">
-          <a href="/data/Muhammad%20Reesa%20Rosyid_Resume.pdf" download="Resume_Muhammad_Reesa_Rosyid" className="font-semibold inline-block bg-yellow-400 text-black px-6 py-3 rounded-full hover:bg-yellow-700 transition-all">
-            Download Resume
-          </a>
-        </div>
-      </section>
-
-      <section id="Project" className="items-center bg-gradient-to-r from-gray-800 via-gray-700 to-gray-600 px-6 py-20 sm:py-40 lg:px-24">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-yellow-500">Project</h2>
-          <p className="mt-4 text-lg text-yellow-400">Explore my academic journey and the institutions that shaped my career.</p>
-        </div>
-        <div className="mt-12 flex overflow-x-auto pb-10 hide-scroll-bar space-x-6">
-          <div className="flex flex-nowrap mx-auto space-x-10 mt-12">
-            <div className="inline-block px-3">
-              <div className="w-72 h-80 max-w-xs overflow-hidden rounded-lg shadow-md bg-gray-400 hover:shadow-xl hover:bg-gray-500 transition-shadow duration-300 ease-in-out p-6 transform hover:scale-105">
-                <h3 className="text-xl font-semibold text-gray-900">E-Commerce Recommendation System</h3>
-                <p className="mt-2 text-gray-800 text-sm">
-                  Membangun sistem rekomendasi berbasis AI yang meningkatkan penjualan sebesar 20% dengan algoritma collaborative filtering.
-                </p>
-                <ul className="mt-2 text-gray-800 text-sm">
-                  <li>- Akurasi: 95%</li>
-                  <li>- Teknologi: Python, TensorFlow</li>
-                </ul>
-                <a href="https://github.com/username/project" className="mt-4 inline-block text-blue-700 font-medium">View on GitHub</a>
+      <main className="mx-auto max-w-5xl px-5">
+        <section id="about" className="relative scroll-mt-16 py-16 sm:py-24">
+          <Circuit />
+          <div className="relative flex flex-col-reverse items-start gap-8 md:flex-row md:items-center md:justify-between">
+            <div className="max-w-2xl">
+              <p className="label mb-4">Semarang, Indonesia</p>
+              <h1 className="text-5xl font-semibold tracking-tighter text-accent sm:text-6xl">Muhammad Reesa Rosyid</h1>
+              <p className="mt-4 text-xl font-medium sm:text-2xl">
+                <span className="text-accent">Machine Learning &amp; Quantum ML.</span> <span className="font-normal text-muted">I research it, then build it into something people can use.</span>
+              </p>
+              <p className="mt-4 text-muted">
+                Computer science graduate working on machine learning, quantum computing and data-driven research. I turn findings into working applications, from health to environmental management.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#projects" className="btn-primary">View Projects <span aria-hidden="true" className="arrow">→</span></a>
+                <a href="/data/Muhammad%20Reesa%20Rosyid_Resume.pdf" download="Resume_Muhammad_Reesa_Rosyid.pdf" className="btn-ghost">Download Resume</a>
+              </div>
+              <div className="mt-6">
+                <Socials />
               </div>
             </div>
+            <img src="/Img/Profile/Profile.png" alt="Portrait of Muhammad Reesa Rosyid" className="h-36 w-36 rounded-full border border-line object-cover grayscale sm:h-56 sm:w-56" />
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="Experience" className="relative bg-gradient-to-r from-gray-700 via-gray-600 to-gray-500 px-6 py-20 sm:py-40 lg:px-24">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-yellow-600">Experience</h2>
-          <p className="mt-4 text-lg text-yellow-500">The places, lessons, and experiences that made me who I am today</p>
-        </div>
-        <div className="space-y-8">
-          {experience.map((item) => (
-            <div key={item._id.$oid}>
-              <div className="bg-gray-400 shadow-lg rounded-xl p-8 transition-all transform hover:scale-105 hover:shadow-2xl hover:bg-gray-500">
-                <div className="flex items-center border-b border-gray-800 pb-4 mb-4">
-                  <img src={`/${item.img_path}`} alt={`${item.company} Logo`} className="w-12 h-12 mr-4 rounded-full shadow-lg" />
-                  <div className="flex-grow">
-                    <h3 className="text-2xl font-semibold text-gray-800">{item.title}</h3>
-                    <p className="text-sm text-gray-800">{item.company}</p>
-                    <p className="text-xs text-gray-700">{item.location} • {item.type}</p>
-                  </div>
-                  <span className="text-sm text-gray-800">{item.period.start} - {item.period.end}</span>
-                </div>
-                <div>
-                  <h4 className="text-lg font-medium text-gray-800 mb-2">Highlights:</h4>
-                  <ul className="list-disc list-inside text-gray-700 space-y-1">
-                    {item.achievements.map((achievement) => (
-                      <li key={achievement}>{achievement}</li>
+        <ul aria-label="Highlights" className="mb-16 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-4">
+          {proof.map(([value, label]) => (
+            <li key={label} className="bg-surface p-5 hover:bg-line motion-safe:transition-colors">
+              <p className="font-mono text-2xl font-medium text-accent sm:text-3xl">{value}</p>
+              <p className="mt-1 text-sm text-muted">{label}</p>
+            </li>
+          ))}
+        </ul>
+
+        <Section id="projects" number="01" title="Featured Projects">
+          <div className="grid gap-5 md:grid-cols-2">
+            {projects.map((project, index) => (
+              <ProjectCard key={project.title} project={project} number={index + 1} />
+            ))}
+          </div>
+        </Section>
+
+        <Section id="publications" number="02" title="Publications">
+          <div className="space-y-5">
+            {publications.map((item) => (
+              <article key={item._id.$oid} className="reveal card">
+                <p className="label">{item.journal} · {item.date}</p>
+                <h3 lang={item.lang} className="mt-2 text-lg font-semibold">{item.title}</h3>
+                <p className="mt-3 text-sm">{item.finding}</p>
+                <details className="mt-3 text-sm">
+                  <summary className="cursor-pointer font-medium text-accent underline-offset-4 hover:underline">Abstract</summary>
+                  <p lang={item.lang} className="mt-2 text-muted">{item.abstract}</p>
+                </details>
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+                  <ul aria-label="Contributors" className="flex">
+                    {item.img_path.map((img, index) => (
+                      <li key={img} className="-ml-2 first:ml-0">
+                        <img src={`/${img}`} alt={`Contributor ${index + 1}`} className="h-9 w-9 rounded-full border-2 border-surface bg-white object-cover grayscale" />
+                      </li>
                     ))}
                   </ul>
+                  <a href={item.doi} target="_blank" rel="noreferrer" className="btn-ghost">View DOI <span aria-hidden="true" className="arrow">→</span></a>
                 </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
+              </article>
+            ))}
+          </div>
+        </Section>
 
-      <section id="Education" className="relative bg-gradient-to-r from-gray-600 via-gray-500 to-gray-400 px-6 py-20 sm:py-40 lg:px-24">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-yellow-600">Education</h2>
-          <p className="mt-4 text-lg text-yellow-500">Explore my academic journey and the institutions that shaped my career.</p>
-        </div>
-        <div className="relative border-l-2 border-gray-200">
-          {education.map((item) => (
-            <div key={item._id.$oid} className="mb-8 flex">
-              <div className="relative">
-                <div className="absolute top-0 left-[-8px] w-3 h-3 bg-yellow-400 rounded-full border border-white" />
-              </div>
-              <div className="ml-10 flex items-start space-x-4">
-                <img src={`/${item.img_path}`} alt={`${item.school} Logo`} className="w-12 h-12 rounded-full object-cover" />
-                <div>
-                  <p className="text-sm text-white">{item.start_date} - {item.end_date}</p>
-                  <h3 className="text-xl font-semibold text-black">{item.school}</h3>
-                  <p className="text-gray-800">{item.field}</p>
-                  <p className="mt-2 text-white">Grade: {item.grade}</p>
-                  <p className="mt-2 text-white">Thesis: {item.thesis}</p>
+        <Section id="experience" number="03" title="Experience">
+          <ol className="space-y-10 border-l border-line pl-6">
+            {experience.map((item) => (
+              <li key={item._id.$oid} className="reveal relative">
+                <span aria-hidden="true" className="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full border border-accent bg-bg" />
+                <p className="label">{month(item.period.start)} – {month(item.period.end)}</p>
+                <div className="mt-2 flex items-start gap-3">
+                  <img src={`/${item.img_path}`} alt="" className="h-10 w-10 shrink-0 rounded-lg bg-white object-contain grayscale" />
+                  <div>
+                    <h3 className="font-semibold">{item.title}</h3>
+                    <p className="text-sm">{item.company}</p>
+                    <p className="text-xs text-muted">{item.location} · {item.type}</p>
+                  </div>
                 </div>
+                <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-muted">
+                  {item.achievements.slice(0, 3).map((achievement) => (
+                    <li key={achievement}>{achievement}</li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        <Section id="skills" number="04" title="Skills">
+          <div className="grid gap-5 md:grid-cols-2">
+            {skillGroups.map((group) => (
+              <div key={group} className="reveal card">
+                <h3 className="mb-4 font-semibold">{group}</h3>
+                <ul className="flex flex-wrap gap-2">
+                  {skills.filter((item) => item.group === group).map((item) => (
+                    <li key={item._id.$oid} className="tag">{item.skill}</li>
+                  ))}
+                </ul>
               </div>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="education" number="05" title="Education & Certifications">
+          <div className="grid items-start gap-5 md:grid-cols-2">
+            <div className="reveal card">
+              <h3 className="mb-4 font-semibold">Education</h3>
+              <ul className="space-y-5">
+                {education.filter((item) => item.grade !== "Drop Out").reverse().map((item) => (
+                  <li key={item._id.$oid} className="flex items-start gap-3">
+                    <img src={`/${item.img_path}`} alt="" className="h-10 w-10 shrink-0 rounded-lg bg-white object-contain p-1 grayscale" />
+                    <div className="text-sm">
+                      <p className="font-medium">{item.school}</p>
+                      <p className="text-muted">{item.field} · {item.start_date}–{item.end_date}</p>
+                      <p className="text-muted">Grade: {item.grade}</p>
+                      {item.thesis !== "-" && <p className="mt-1 text-muted">Thesis: {item.thesis}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
-          ))}
-        </div>
-      </section>
-
-      <section id="Publication" className="relative bg-gradient-to-r from-gray-500 via-gray-400 to-gray-300 px-6 py-20 sm:py-40 lg:px-24">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-yellow-800">Publication</h2>
-          <p className="mt-4 text-lg text-yellow-700">Contributions to Knowledge: My Published Works</p>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
-          {publications.map((item) => (
-            <PublicationCard key={item._id.$oid} item={item} />
-          ))}
-        </div>
-      </section>
-
-      <SkillsCertificates />
-      <Footer />
+            <Certificates />
+          </div>
+        </Section>
+      </main>
+      <div className="mx-auto max-w-5xl px-5">
+        <Footer />
+      </div>
     </>
   );
 }
