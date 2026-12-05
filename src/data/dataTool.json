@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Python",
+    "logo": "/Img/Tools/python.svg"
+  },
+  {
+    "name": "TensorFlow",
+    "logo": "/Img/Tools/tensorflow.svg"
+  },
+  {
+    "name": "Qiskit",
+    "logo": "/Img/Tools/qiskit.svg"
+  },
+  {
+    "name": "Scikit-learn",
+    "logo": "/Img/Tools/scikitlearn.svg"
+  },
+  {
+    "name": "Streamlit",
+    "logo": "/Img/Tools/streamlit.svg"
+  },
+  {
+    "name": "HTML",
+    "logo": "/Img/Tools/html5.svg"
+  },
+  {
+    "name": "CSS",
+    "logo": "/Img/Tools/css.svg"
+  },
+  {
+    "name": "JavaScript",
+    "logo": "/Img/Tools/javascript.svg"
+  },
+  {
+    "name": "Visual Studio Code",
+    "logo": "/Img/Tools/vscode.svg"
+  },
+  {
+    "name": "Docker",
+    "logo": "/Img/Tools/docker.svg"
+  },
+  {
+    "name": "Microsoft Office"
+  },
+  {
+    "name": "GitHub",
+    "logo": "/Img/Tools/github.svg"
+  },
+  {
+    "name": "Power BI"
+  },
+  {
+    "name": "Superset",
+    "logo": "/Img/Tools/apachesuperset.svg"
+  },
+  {
+    "name": "Airflow",
+    "logo": "/Img/Tools/apacheairflow.svg"
+  },
+  {
+    "name": "Kafka",
+    "logo": "/Img/Tools/apachekafka.svg"
+  }
+]

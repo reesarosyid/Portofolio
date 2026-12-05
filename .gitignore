@@ -18,3 +18,6 @@ docker.sh
 
 # Local notes
 note/
+
+# Generated at build time
+public/resume.pdf

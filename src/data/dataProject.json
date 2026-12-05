@@ -1,6 +1,7 @@
 [
   {
     "title": "Quantum ML for Corrosion Inhibition",
+    "year": "2024",
     "problem": "Predict the corrosion inhibition efficiency of expired pharmaceutical compounds.",
     "approach": "A QSPR model using DFT-derived features, comparing QSVM, a variational quantum circuit and a quantum neural network.",
     "result": "QSVM performed best: RMSE 4.36, MAE 3.19, MAD 3.08.",
@@ -8,6 +9,7 @@
   },
   {
     "title": "KukuKu: Nail Disease Detection",
+    "year": "2023",
     "problem": "Spot early signs of disease from a photo of a user's nails.",
     "approach": "A mobile app that captures nail images and analyzes them with a convolutional neural network.",
     "result": "Selected as one of the top 68 product-based capstones out of 787 in Bangkit 2023.",
@@ -15,11 +17,13 @@
   },
   {
     "title": "Waste Management Dashboard",
+    "year": "2024",
     "problem": "Support research on waste management with compost waste data from the Department of Environmental Affairs (DLH) of Kendal Regency.",
     "approach": "A prototype web dashboard with data preprocessing, an integrated machine learning model, predictive analytics and visualizations."
   },
   {
     "title": "Data Science Capstone",
+    "year": "2022",
     "problem": "Four prediction and analysis problems, each built into a model and deployed on a website.",
     "approach": "Taxi price prediction (linear regression), rainfall forecasting in Australia (classification), heart failure anticipation (ensemble classification) and customer segmentation (clustering)."
   }

@@ -42,8 +42,8 @@ for entry in config["content"]:
 # the select values must be the groups the page renders
 skills = next(e for e in config["content"] if e["name"] == "skills")
 groups = next(f for f in skills["fields"] if f["name"] == "group")["options"]["values"]
-page = open("src/app/page.jsx").read()
-errors += [f"group {g!r} is not rendered by page.jsx" for g in groups if f'"{g}"' not in page]
+page = open("src/lib/site.mjs").read()
+errors += [f"group {g!r} is not listed in src/lib/site.mjs" for g in groups if f'"{g}"' not in page]
 
 print("\n".join(errors) or "CMS config matches data")
 sys.exit(bool(errors))

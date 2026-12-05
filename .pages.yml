@@ -7,12 +7,6 @@ media:
     output: /Img
     categories: [image]
     rename: safe
-  - name: documents
-    label: Documents
-    input: public/data
-    output: /data
-    categories: [document]
-    rename: safe
 
 settings:
   commit:
@@ -27,6 +21,10 @@ content:
       - name: name
         type: string
         required: true
+      - name: author_name
+        type: string
+        label: Nama author di publikasi
+        description: "Nama yang ditebalkan, mis. Rosyid, M. R."
       - name: short_name
         type: string
         label: Short name (navbar)
@@ -58,17 +56,12 @@ content:
       - name: instagram
         type: string
         label: Instagram URL
-      - name: resume
-        label: Resume (PDF)
-        type: file
-        options: { media: documents, extensions: [pdf] }
 
   - name: experience
     label: Experience
     type: file
     path: src/data/dataExperience.json
     list: true
-    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
     fields:
       - name: img_path
         label: Logo
@@ -111,11 +104,17 @@ content:
     type: file
     path: src/data/dataProject.json
     list: true
-    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
     fields:
       - name: title
         type: string
         required: true
+      - name: year
+        type: string
+        required: true
+        description: "Format: 2025"
+        pattern:
+          regex: '^[0-9]{4}$'
+          message: Isi tahun 4 digit
       - name: problem
         type: text
         required: true
@@ -138,14 +137,20 @@ content:
     type: file
     path: src/data/dataPublication.json
     list: true
-    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
     fields:
       - name: title
         type: string
         required: true
+      - name: authors
+        type: string
+        list: true
+        description: "Format Rosyid, M. R. Satu nama per baris, sesuai urutan di paper."
       - name: date
         type: string
         description: "Format: Jul 16, 2024"
+        pattern:
+          regex: '^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{1,2}, [0-9]{4}$'
+          message: Format harus seperti Jul 16, 2024
       - name: journal
         type: string
         required: true
@@ -177,8 +182,7 @@ content:
         options:
           values:
             - "Machine Learning & Research"
-            - "Programming"
-            - "Data Engineering & Tools"
+            - "Data & Systems"
             - "Soft Skills"
       - name: bar
         type: number
@@ -187,12 +191,28 @@ content:
         type: string
         hidden: true
 
+  - name: tools
+    label: Tools
+    type: file
+    path: src/data/dataTool.json
+    list: true
+    fields:
+      - name: name
+        type: string
+        required: true
+      - name: logo
+        type: image
+        description: "SVG atau PNG berlatar transparan. Ditampilkan sebagai siluet putih."
+        options: { media: images, path: public/Img/Tools }
+      - name: link
+        type: string
+        label: Link (opsional)
+
   - name: education
     label: Education
     type: file
     path: src/data/dataEducation.json
     list: true
-    description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
     fields:
       - name: img_path
         label: Logo
@@ -204,9 +224,16 @@ content:
       - name: start_date
         type: string
         label: Start year
+        pattern:
+          regex: '^[0-9]{4}$'
+          message: Isi tahun 4 digit
       - name: end_date
         type: string
         label: End year
+        description: "Tahun 4 digit, atau Present"
+        pattern:
+          regex: '^([0-9]{4}|Present)$'
+          message: Isi tahun 4 digit atau Present
       - name: field
         type: string
       - name: grade
@@ -223,7 +250,6 @@ content:
     type: file
     path: src/data/dataCertificate.json
     list: true
-    description: "3 entri teratas tampil di halaman. Geser yang terbaru ke paling atas."
     fields:
       - name: img_path
         label: Logo
@@ -237,10 +263,50 @@ content:
         required: true
       - name: issued
         type: string
-        description: "Format: Dec 2024"
+        description: "Format: Dec 2024. Tiga terbaru tampil di halaman."
+        pattern:
+          regex: '^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{4}$'
+          message: Format harus seperti Dec 2024
       - name: credentialId
         type: string
         label: Credential ID
       - name: link
         type: string
         label: Credential URL
+
+  - name: awards
+    label: Honors & Awards
+    type: file
+    path: src/data/dataAward.json
+    list: true
+    fields:
+      - name: img_path
+        label: Logo
+        type: image
+        options: { media: images, path: public/Img/Experience }
+      - name: title
+        type: string
+        required: true
+      - name: affiliation
+        type: string
+        description: Lembaga yang memberikan penghargaan
+      - name: date
+        type: string
+        description: "Format: Jul 2023"
+        pattern:
+          regex: '^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{4}$'
+          message: Format harus seperti Jul 2023
+      - name: description
+        type: text
+
+  - name: languages
+    label: Languages (resume)
+    type: file
+    path: src/data/dataLanguage.json
+    list: true
+    fields:
+      - name: language
+        type: string
+        required: true
+      - name: level
+        type: string

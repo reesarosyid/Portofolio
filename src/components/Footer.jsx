@@ -8,7 +8,7 @@ const { email, contact, location, name } = profile;
 export default function Footer() {
   return (
     <footer>
-      <Section id="contact" number="06" title="Contact">
+      <Section id="contact" number="08" title="Contact">
         <p className="max-w-xl text-muted">{contact}</p>
         <div className="mt-6 flex flex-wrap items-center gap-4">
           <a href={`mailto:${email}`} className="link break-all font-mono text-lg sm:text-2xl">{email}</a>

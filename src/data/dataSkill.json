@@ -37,7 +37,7 @@
   },
   {
     "skill": "Database",
-    "group": "Data Engineering & Tools",
+    "group": "Data & Systems",
     "bar": 3,
     "level": "Intermediate"
   },
@@ -60,117 +60,21 @@
     "level": "Intermediate"
   },
   {
-    "skill": "Python",
-    "group": "Programming",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
     "skill": "SQL",
-    "group": "Programming",
+    "group": "Data & Systems",
     "bar": 4,
     "level": "Advanced"
   },
   {
     "skill": "NoSQL",
-    "group": "Programming",
+    "group": "Data & Systems",
     "bar": 3,
     "level": "Intermediate"
   },
   {
     "skill": "Linux Script",
-    "group": "Programming",
+    "group": "Data & Systems",
     "bar": 3,
     "level": "Intermediate"
-  },
-  {
-    "skill": "HTML",
-    "group": "Programming",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
-    "skill": "CSS",
-    "group": "Programming",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "JavaScript",
-    "group": "Programming",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Tensorflow",
-    "group": "Machine Learning & Research",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
-    "skill": "Qiskit",
-    "group": "Machine Learning & Research",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Scikit-learn",
-    "group": "Machine Learning & Research",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
-    "skill": "Streamlit",
-    "group": "Data Engineering & Tools",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Visual Studio Code",
-    "group": "Data Engineering & Tools",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
-    "skill": "Docker",
-    "group": "Data Engineering & Tools",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Microsoft Office",
-    "group": "Data Engineering & Tools",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
-    "skill": "Github",
-    "group": "Data Engineering & Tools",
-    "bar": 4,
-    "level": "Advanced"
-  },
-  {
-    "skill": "PowerBI",
-    "group": "Data Engineering & Tools",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Superset",
-    "group": "Data Engineering & Tools",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Airflow",
-    "group": "Data Engineering & Tools",
-    "bar": 3,
-    "level": "Intermediate"
-  },
-  {
-    "skill": "Kafka",
-    "group": "Data Engineering & Tools",
-    "bar": 2,
-    "level": "Beginner"
   }
 ]

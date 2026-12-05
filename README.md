@@ -11,8 +11,9 @@ npm start       # serve the build
 
 - `src/app` - layout and page
 - `src/components` - page pieces
+- `src/lib` - sorting and the black hole renderer; the resume PDF is built from the data by `scripts/build-resume.mjs` (`npm test`)
 - `src/data` - all page content (JSON)
-- `public` - images and resume
+- `public` - images (and `resume.pdf`, generated at build time)
 
 ## Editing content
 

@@ -16,7 +16,7 @@
 
 @layer components {
   .card {
-    @apply rounded-xl border border-line bg-surface p-6 hover:border-neutral-500 motion-safe:transition-colors;
+    @apply rounded-xl border border-line bg-surface/70 p-6 hover:border-neutral-500 motion-safe:transition-colors;
   }
   .btn {
     @apply inline-flex items-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-medium motion-safe:transition-colors;
@@ -59,6 +59,46 @@
   display: none;
 }
 
+/* tools marquee */
+.marquee-row {
+  overflow: hidden;
+  padding-block: 0.375rem;
+  mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee var(--duration) linear infinite;
+}
+.marquee-reverse {
+  animation-direction: reverse;
+}
+.marquee-list {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  padding-right: 0.75rem;
+}
+.marquee:hover .marquee-track,
+.marquee:active .marquee-track {
+  animation-play-state: paused;
+}
+/* keyboard users get a still, wrapped list so the focused item is always visible */
+.marquee:has(:focus-visible) .marquee-row {
+  mask-image: none;
+}
+.marquee:has(:focus-visible) .marquee-track {
+  animation: none;
+  width: auto;
+}
+.marquee:has(:focus-visible) .marquee-list {
+  flex-wrap: wrap;
+  flex-shrink: 1;
+}
+.marquee:has(:focus-visible) .marquee-copy {
+  display: none;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -88,4 +128,8 @@
 @keyframes rise {
   from { opacity: 0; translate: 0 24px; }
   to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
 }
