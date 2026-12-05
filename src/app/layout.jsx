@@ -9,7 +9,7 @@ const title = `${profile.name} | ${profile.headline.replace(/\.$/, "")}`;
 const description = profile.intro;
 
 export const metadata = {
-  metadataBase: new URL("https://portofolio-rouge-delta.vercel.app"),
+  metadataBase: new URL("https://reesarrosyid-portofolio.vercel.app"),
   title,
   description,
   icons: { icon: "/Img/Icon/P.png" },

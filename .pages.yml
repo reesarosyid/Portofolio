@@ -43,18 +43,6 @@ content:
       - name: intro
         type: text
         required: true
-      - name: gpa
-        type: string
-        label: GPA
-      - name: gpa_label
-        type: string
-        label: GPA label
-      - name: award
-        type: string
-        label: Award highlight
-      - name: award_label
-        type: string
-        label: Award label
       - name: contact
         type: text
         label: Contact text
@@ -152,10 +140,6 @@ content:
     list: true
     description: "Urutan di sini = urutan di web. Geser entri terbaru ke paling atas."
     fields:
-      - name: img_path
-        label: Contributor photos
-        type: image
-        options: { media: images, path: public/Img/Publication, multiple: true }
       - name: title
         type: string
         required: true

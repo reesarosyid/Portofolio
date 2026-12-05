@@ -5,20 +5,12 @@ import Header from "../components/Header";
 import ProjectCard from "../components/ProjectCard";
 import Section from "../components/Section";
 import Socials from "../components/Socials";
-import certificates from "../data/dataCertificate.json";
 import education from "../data/dataEducation.json";
 import experience from "../data/dataExperience.json";
 import profile from "../data/dataProfile.json";
 import projects from "../data/dataProject.json";
 import publications from "../data/dataPublication.json";
 import skills from "../data/dataSkill.json";
-
-const proof = [
-  [publications.length, "publications"],
-  [profile.gpa, profile.gpa_label],
-  [certificates.length, "certifications"],
-  [profile.award, profile.award_label],
-].filter(([value]) => value);
 
 const skillGroups = ["Machine Learning & Research", "Programming", "Data Engineering & Tools", "Soft Skills"];
 
@@ -53,15 +45,6 @@ export default function Home() {
           </div>
         </section>
 
-        <ul aria-label="Highlights" className="mb-16 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-4">
-          {proof.map(([value, label]) => (
-            <li key={label} className="bg-surface p-5 hover:bg-line motion-safe:transition-colors">
-              <p className="font-mono text-2xl font-medium text-accent sm:text-3xl">{value}</p>
-              <p className="mt-1 text-sm text-muted">{label}</p>
-            </li>
-          ))}
-        </ul>
-
         <Section id="projects" number="01" title="Featured Projects">
           <div className="grid gap-5 md:grid-cols-2">
             {projects.map((project, index) => (
@@ -83,16 +66,11 @@ export default function Home() {
                     <p lang={item.lang || undefined} className="mt-2 text-muted">{item.abstract}</p>
                   </details>
                 )}
-                <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
-                  <ul aria-label="Contributors" className="flex">
-                    {(item.img_path || []).map((img, index) => (
-                      <li key={index} className="-ml-2 first:ml-0">
-                        <img src={img} alt={`Contributor ${index + 1}`} className="h-9 w-9 rounded-full border-2 border-surface bg-white object-cover grayscale" />
-                      </li>
-                    ))}
-                  </ul>
-                  {item.doi && <a href={item.doi} target="_blank" rel="noreferrer" className="btn-ghost">View DOI <span aria-hidden="true" className="arrow">→</span></a>}
-                </div>
+                {item.doi && (
+                  <p className="mt-5">
+                    <a href={item.doi} target="_blank" rel="noreferrer" className="btn-ghost">View DOI <span aria-hidden="true" className="arrow">→</span></a>
+                  </p>
+                )}
               </article>
             ))}
           </div>
